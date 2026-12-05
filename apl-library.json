@@ -1,0 +1,20 @@
+{
+  "name": "jupyter_nbextensions_configurator",
+  "package": "jupyter_nbextensions_configurator",
+  "version": "1.0.0",
+  "title": "مكتبة jupyter_nbextensions_configurator — مكتبة jupyter_nbextensions_configurator للغة APL للغة APL",
+  "description": "مكتبة jupyter_nbextensions_configurator للغة APL. كلمات عربية للغة APL تلف حزمة jupyter_nbextensions_configurator.",
+  "entry": "jupyter_nbextensions_configurator_funcs.py",
+  "license": "PSF-2.0",
+  "python": ">=3.9",
+  "requires": [
+    "jupyter_nbextensions_configurator"
+  ],
+  "libraries": [],
+  "keywords": [
+    "apl",
+    "arabic",
+    "jupyter_nbextensions_configurator"
+  ],
+  "homepage": "https://github.com/AmmarBasha2011/apl-jupyter_nbextensions_configurator"
+}
