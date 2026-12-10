@@ -3,7 +3,7 @@
  "package": "jupyter_nbextensions_configurator",
  "version": "1.0.0",
  "title": "مكتبة jupyter_nbextensions_configurator للغة APL",
- "description": "مكتبة jupyter_nbextensions_configurator للغة APL. كلمات عربية للغة APL تلف حزمة jupyter_nbextensions_configurator.",
+ "description": "إعداد إضافات Jupyter بأسماء عربية: صفحات الإعداد وواجهتها.",
  "entry": "jupyter_nbextensions_configurator_funcs.py",
  "license": "PSF-2.0",
  "python": ">=3.9",
